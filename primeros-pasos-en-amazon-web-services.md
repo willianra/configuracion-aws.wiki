@@ -9,7 +9,7 @@ ubuntu@ip-172-31-23-0:~$sudo apt-get install mysql-server-5.7
 password para el root :sistemas2
 # como conectarse a mysql 
 ubuntu@ip-172-31-23-0:~$ mysql -u root -p
-#c rear un usuario en mysql 
+# c rear un usuario en mysql 
 mysql>CREATE USER 'admin'@'%' IDENTIFIED BY '123';
 agregar privilegios al usuario creado 
 mysql>GRANT ALL PRIVILEGES ON *.* TO 'admin'@'%';
