@@ -26,9 +26,6 @@ ubuntu@ip-172-31-23-0:~$ sudo nano  /etc/mysql/mysql.conf.d/mysql.cnf
 luego reiniciar el servidor mysql
 ubuntu@ip-172-31-23-0:~$ sudo service mysql restart
 luego probar en el mysql workbeanch con usuario admin pass 123 y la ip del la instancia
-# # install postgresql
-ubuntu@ip-172-31-23-0:~$  sudo apt-get install postgresql
-para verificar si esta instalado
-ubuntu@ip-172-31-23-0:~$ psql
+
 
 
